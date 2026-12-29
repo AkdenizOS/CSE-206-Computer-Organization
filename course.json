@@ -1,0 +1,180 @@
+{
+  "version": 2,
+  "code": "CSE 206",
+  "slug": "cse-206",
+  "title": "Computer Organization",
+  "program": "cse",
+  "year": 2,
+  "repo": "CSE-206-Computer-Organization",
+  "lead": "Bir komutun donanımda nasıl yürütüldüğünü IAS, önbellek ve x86 örnekleriyle izle.",
+  "start": {
+    "title": "İlk dersten başla",
+    "page": "?konu=performans"
+  },
+  "parts": [
+    {
+      "title": "Vize · İşlemci ve bellek",
+      "exam": "vize",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "performans",
+          "file": "lessons/performans.html",
+          "title": "Mimari ve Amdahl yasası",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "ias",
+          "file": "lessons/ias.html",
+          "title": "IAS ve komut çevrimi",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "onbellek",
+          "file": "lessons/onbellek.html",
+          "title": "Önbellekte adres eşleme",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "bellek",
+          "file": "lessons/bellek.html",
+          "title": "Hamming kodu, RAID ve DMA",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "aritmetik",
+          "file": "lessons/aritmetik.html",
+          "title": "İkinin tümleyeni ve taşma",
+          "min": 12
+        }
+      ]
+    },
+    {
+      "title": "Final · Mantık ve programlama",
+      "exam": "final",
+      "items": [
+        {
+          "kind": "lesson",
+          "slug": "mantik",
+          "file": "lessons/mantik.html",
+          "title": "Mantık kapılarından yazmaca",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "adresleme",
+          "file": "lessons/adresleme.html",
+          "title": "Komut kümesi ve adresleme",
+          "min": 12
+        },
+        {
+          "kind": "lesson",
+          "slug": "x86",
+          "file": "lessons/x86.html",
+          "title": "x86 yazmaçları ve döngüler",
+          "min": 12
+        }
+      ]
+    },
+    {
+      "title": "Tekrar ve kaynaklar",
+      "items": [
+        {
+          "kind": "questions",
+          "title": "Sınavlar ve alıştırmalar"
+        },
+        {
+          "kind": "note",
+          "title": "Ders bilgileri",
+          "file": "course-info.md"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "group": "Slaytlar",
+      "title": "2023-2024 · week13 ch13 addressing modes",
+      "file": "resources/slides/2023-2024/week13-ch13-addressing-modes.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "2024-2025 · week01 ch1 corg introduction",
+      "file": "resources/slides/2024-2025/week01-ch1-corg-introduction.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "2024-2025 · week02 ch2 computer evolution",
+      "file": "resources/slides/2024-2025/week02-ch2-computer-evolution.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "2024-2025 · week03 ch3 computer systems",
+      "file": "resources/slides/2024-2025/week03-ch3-computer-systems.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "2024-2025 · week04 06 ch4 cache memory",
+      "file": "resources/slides/2024-2025/week04-06-ch4-cache-memory.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "2024-2025 · week08 ch5 ch6 external memory and io",
+      "file": "resources/slides/2024-2025/week08-ch5-ch6-external-memory-and-io.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "2024-2025 · week09 ch9 ch10 number systems and computer arithmetic",
+      "file": "resources/slides/2024-2025/week09-ch9-ch10-number-systems-and-computer-arithmetic.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "2024-2025 · week10 ch11 digital logic",
+      "file": "resources/slides/2024-2025/week10-ch11-digital-logic.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "2024-2025 · week11 ch12 instruction sets",
+      "file": "resources/slides/2024-2025/week11-ch12-instruction-sets.pdf"
+    },
+    {
+      "group": "Slaytlar",
+      "title": "2024-2025 · week12 15 assembly language",
+      "file": "resources/slides/2024-2025/week12-15-assembly-language.pdf"
+    },
+    {
+      "group": "Kitaplar",
+      "title": "Bilgisayar Organizasyonu ve Mimarisi 10. - William Stallings",
+      "file": "resources/books/Bilgisayar Organizasyonu ve Mimarisi 10. - William Stallings.pdf"
+    },
+    {
+      "group": "Kitaplar",
+      "title": "Computer Organization and Architecture 10th - William Stallings",
+      "file": "resources/books/Computer Organization and Architecture 10th - William Stallings.pdf"
+    },
+    {
+      "group": "Ders bilgileri",
+      "title": "Ders bilgi formu",
+      "file": "resources/syllabus.pdf"
+    }
+  ],
+  "assignments": [
+    {
+      "title": "CPU Emulator · 2025",
+      "file": "assignments/cpu-emulator/CSE206-A1_CPU_Emulatorv2.pdf"
+    },
+    {
+      "title": "CPU Emulator · 2021",
+      "file": "assignments/hw1/CSE206 Computer Organization HW1.pdf"
+    },
+    {
+      "title": "CPU Emulator · Java",
+      "file": "assignments/cpu-emulator-2019/README.md"
+    }
+  ],
+  "questions": "exams/questions.json"
+}

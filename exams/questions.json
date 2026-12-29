@@ -1,0 +1,1867 @@
+{
+  "version": 2,
+  "papers": [
+    {
+      "id": "2017-vize",
+      "title": "2017 Bahar · Vize",
+      "file": "exams/archive/2017-vize.pdf",
+      "exam": "vize"
+    },
+    {
+      "id": "2022-vize",
+      "title": "2022 Bahar · Vize",
+      "file": "exams/archive/2022-vize.pdf",
+      "exam": "vize"
+    },
+    {
+      "id": "derleme",
+      "title": "Çıkmış sorular derlemesi",
+      "file": "exams/archive/derleme.pdf",
+      "exam": "other"
+    },
+    {
+      "id": "final",
+      "title": "Final arşivi",
+      "file": "exams/archive/final.pdf",
+      "exam": "final"
+    },
+    {
+      "id": "vize-derleme",
+      "title": "Vize derlemesi",
+      "file": "exams/archive/vize-derleme.pdf",
+      "exam": "vize"
+    },
+    {
+      "id": "2025-vize-01",
+      "title": "14 Nisan 2025 · Vize · Görsel 1",
+      "file": "exams/archive/2025-vize-01.jpg",
+      "exam": "vize"
+    },
+    {
+      "id": "2025-vize-02",
+      "title": "14 Nisan 2025 · Vize · Görsel 2",
+      "file": "exams/archive/2025-vize-02.jpg",
+      "exam": "vize"
+    },
+    {
+      "id": "cse-206-01",
+      "title": "CSE 206 arşivi · Görsel 1",
+      "file": "exams/archive/cse-206-01.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-02",
+      "title": "CSE 206 arşivi · Görsel 2",
+      "file": "exams/archive/cse-206-02.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-03",
+      "title": "CSE 206 arşivi · Görsel 3",
+      "file": "exams/archive/cse-206-03.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-04",
+      "title": "CSE 206 arşivi · Görsel 4",
+      "file": "exams/archive/cse-206-04.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-05",
+      "title": "CSE 206 arşivi · Görsel 5",
+      "file": "exams/archive/cse-206-05.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-06",
+      "title": "CSE 206 arşivi · Görsel 6",
+      "file": "exams/archive/cse-206-06.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-07",
+      "title": "CSE 206 arşivi · Görsel 7",
+      "file": "exams/archive/cse-206-07.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-08",
+      "title": "CSE 206 arşivi · Görsel 8",
+      "file": "exams/archive/cse-206-08.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-09",
+      "title": "CSE 206 arşivi · Görsel 9",
+      "file": "exams/archive/cse-206-09.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-10",
+      "title": "CSE 206 arşivi · Görsel 10",
+      "file": "exams/archive/cse-206-10.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-11",
+      "title": "CSE 206 arşivi · Görsel 11",
+      "file": "exams/archive/cse-206-11.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-12",
+      "title": "CSE 206 arşivi · Görsel 12",
+      "file": "exams/archive/cse-206-12.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-13",
+      "title": "CSE 206 arşivi · Görsel 13",
+      "file": "exams/archive/cse-206-13.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-14",
+      "title": "CSE 206 arşivi · Görsel 14",
+      "file": "exams/archive/cse-206-14.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-15",
+      "title": "CSE 206 arşivi · Görsel 15",
+      "file": "exams/archive/cse-206-15.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-16",
+      "title": "CSE 206 arşivi · Görsel 16",
+      "file": "exams/archive/cse-206-16.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-17",
+      "title": "CSE 206 arşivi · Görsel 17",
+      "file": "exams/archive/cse-206-17.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-18",
+      "title": "CSE 206 arşivi · Görsel 18",
+      "file": "exams/archive/cse-206-18.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-19",
+      "title": "CSE 206 arşivi · Görsel 19",
+      "file": "exams/archive/cse-206-19.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-20",
+      "title": "CSE 206 arşivi · Görsel 20",
+      "file": "exams/archive/cse-206-20.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-21",
+      "title": "CSE 206 arşivi · Görsel 21",
+      "file": "exams/archive/cse-206-21.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-22",
+      "title": "CSE 206 arşivi · Görsel 22",
+      "file": "exams/archive/cse-206-22.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-23",
+      "title": "CSE 206 arşivi · Görsel 23",
+      "file": "exams/archive/cse-206-23.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-01",
+      "title": "CSE 206 ek arşivi · Görsel 1",
+      "file": "exams/archive/cse-206-ek-01.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-02",
+      "title": "CSE 206 ek arşivi · Görsel 2",
+      "file": "exams/archive/cse-206-ek-02.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-03",
+      "title": "CSE 206 ek arşivi · Görsel 3",
+      "file": "exams/archive/cse-206-ek-03.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-04",
+      "title": "CSE 206 ek arşivi · Görsel 4",
+      "file": "exams/archive/cse-206-ek-04.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-05",
+      "title": "CSE 206 ek arşivi · Görsel 5",
+      "file": "exams/archive/cse-206-ek-05.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-06",
+      "title": "CSE 206 ek arşivi · Görsel 6",
+      "file": "exams/archive/cse-206-ek-06.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-07",
+      "title": "CSE 206 ek arşivi · Görsel 7",
+      "file": "exams/archive/cse-206-ek-07.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-08",
+      "title": "CSE 206 ek arşivi · Görsel 8",
+      "file": "exams/archive/cse-206-ek-08.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-09",
+      "title": "CSE 206 ek arşivi · Görsel 9",
+      "file": "exams/archive/cse-206-ek-09.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-10",
+      "title": "CSE 206 ek arşivi · Görsel 10",
+      "file": "exams/archive/cse-206-ek-10.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-11",
+      "title": "CSE 206 ek arşivi · Görsel 11",
+      "file": "exams/archive/cse-206-ek-11.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-12",
+      "title": "CSE 206 ek arşivi · Görsel 12",
+      "file": "exams/archive/cse-206-ek-12.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-13",
+      "title": "CSE 206 ek arşivi · Görsel 13",
+      "file": "exams/archive/cse-206-ek-13.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-14",
+      "title": "CSE 206 ek arşivi · Görsel 14",
+      "file": "exams/archive/cse-206-ek-14.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-15",
+      "title": "CSE 206 ek arşivi · Görsel 15",
+      "file": "exams/archive/cse-206-ek-15.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-16",
+      "title": "CSE 206 ek arşivi · Görsel 16",
+      "file": "exams/archive/cse-206-ek-16.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-17",
+      "title": "CSE 206 ek arşivi · Görsel 17",
+      "file": "exams/archive/cse-206-ek-17.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-18",
+      "title": "CSE 206 ek arşivi · Görsel 18",
+      "file": "exams/archive/cse-206-ek-18.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-19",
+      "title": "CSE 206 ek arşivi · Görsel 19",
+      "file": "exams/archive/cse-206-ek-19.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-20",
+      "title": "CSE 206 ek arşivi · Görsel 20",
+      "file": "exams/archive/cse-206-ek-20.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-21",
+      "title": "CSE 206 ek arşivi · Görsel 21",
+      "file": "exams/archive/cse-206-ek-21.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-22",
+      "title": "CSE 206 ek arşivi · Görsel 22",
+      "file": "exams/archive/cse-206-ek-22.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-23",
+      "title": "CSE 206 ek arşivi · Görsel 23",
+      "file": "exams/archive/cse-206-ek-23.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-24",
+      "title": "CSE 206 ek arşivi · Görsel 24",
+      "file": "exams/archive/cse-206-ek-24.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-25",
+      "title": "CSE 206 ek arşivi · Görsel 25",
+      "file": "exams/archive/cse-206-ek-25.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "cse-206-ek-26",
+      "title": "CSE 206 ek arşivi · Görsel 26",
+      "file": "exams/archive/cse-206-ek-26.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "final-01",
+      "title": "Final arşivi · Görsel 1",
+      "file": "exams/archive/final-01.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-02",
+      "title": "Final arşivi · Görsel 2",
+      "file": "exams/archive/final-02.jpeg",
+      "exam": "final"
+    },
+    {
+      "id": "final-03",
+      "title": "Final arşivi · Görsel 3",
+      "file": "exams/archive/final-03.jpeg",
+      "exam": "final"
+    },
+    {
+      "id": "final-04",
+      "title": "Final arşivi · Görsel 4",
+      "file": "exams/archive/final-04.jpeg",
+      "exam": "final"
+    },
+    {
+      "id": "final-05",
+      "title": "Final arşivi · Görsel 5",
+      "file": "exams/archive/final-05.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-06",
+      "title": "Final arşivi · Görsel 6",
+      "file": "exams/archive/final-06.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-07",
+      "title": "Final arşivi · Görsel 7",
+      "file": "exams/archive/final-07.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-08",
+      "title": "Final arşivi · Görsel 8",
+      "file": "exams/archive/final-08.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-09",
+      "title": "Final arşivi · Görsel 9",
+      "file": "exams/archive/final-09.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-10",
+      "title": "Final arşivi · Görsel 10",
+      "file": "exams/archive/final-10.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-11",
+      "title": "Final arşivi · Görsel 11",
+      "file": "exams/archive/final-11.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-12",
+      "title": "Final arşivi · Görsel 12",
+      "file": "exams/archive/final-12.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-13",
+      "title": "Final arşivi · Görsel 13",
+      "file": "exams/archive/final-13.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-14",
+      "title": "Final arşivi · Görsel 14",
+      "file": "exams/archive/final-14.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-15",
+      "title": "Final arşivi · Görsel 15",
+      "file": "exams/archive/final-15.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-16",
+      "title": "Final arşivi · Görsel 16",
+      "file": "exams/archive/final-16.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-17",
+      "title": "Final arşivi · Görsel 17",
+      "file": "exams/archive/final-17.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-18",
+      "title": "Final arşivi · Görsel 18",
+      "file": "exams/archive/final-18.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-19",
+      "title": "Final arşivi · Görsel 19",
+      "file": "exams/archive/final-19.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-20",
+      "title": "Final arşivi · Görsel 20",
+      "file": "exams/archive/final-20.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-21",
+      "title": "Final arşivi · Görsel 21",
+      "file": "exams/archive/final-21.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-22",
+      "title": "Final arşivi · Görsel 22",
+      "file": "exams/archive/final-22.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-23",
+      "title": "Final arşivi · Görsel 23",
+      "file": "exams/archive/final-23.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-24",
+      "title": "Final arşivi · Görsel 24",
+      "file": "exams/archive/final-24.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-25",
+      "title": "Final arşivi · Görsel 25",
+      "file": "exams/archive/final-25.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-26",
+      "title": "Final arşivi · Görsel 26",
+      "file": "exams/archive/final-26.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-27",
+      "title": "Final arşivi · Görsel 27",
+      "file": "exams/archive/final-27.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-28",
+      "title": "Final arşivi · Görsel 28",
+      "file": "exams/archive/final-28.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-29",
+      "title": "Final arşivi · Görsel 29",
+      "file": "exams/archive/final-29.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-30",
+      "title": "Final arşivi · Görsel 30",
+      "file": "exams/archive/final-30.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-31",
+      "title": "Final arşivi · Görsel 31",
+      "file": "exams/archive/final-31.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-32",
+      "title": "Final arşivi · Görsel 32",
+      "file": "exams/archive/final-32.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-33",
+      "title": "Final arşivi · Görsel 33",
+      "file": "exams/archive/final-33.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-34",
+      "title": "Final arşivi · Görsel 34",
+      "file": "exams/archive/final-34.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-35",
+      "title": "Final arşivi · Görsel 35",
+      "file": "exams/archive/final-35.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-36",
+      "title": "Final arşivi · Görsel 36",
+      "file": "exams/archive/final-36.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-37",
+      "title": "Final arşivi · Görsel 37",
+      "file": "exams/archive/final-37.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-38",
+      "title": "Final arşivi · Görsel 38",
+      "file": "exams/archive/final-38.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-ekran-01",
+      "title": "Final ekranı · Görsel 1",
+      "file": "exams/archive/final-ekran-01.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-ekran-02",
+      "title": "Final ekranı · Görsel 2",
+      "file": "exams/archive/final-ekran-02.jpeg",
+      "exam": "final"
+    },
+    {
+      "id": "final-ekran-03",
+      "title": "Final ekranı · Görsel 3",
+      "file": "exams/archive/final-ekran-03.jpeg",
+      "exam": "final"
+    },
+    {
+      "id": "final-ekran-04",
+      "title": "Final ekranı · Görsel 4",
+      "file": "exams/archive/final-ekran-04.jpeg",
+      "exam": "final"
+    },
+    {
+      "id": "final-ekran-05",
+      "title": "Final ekranı · Görsel 5",
+      "file": "exams/archive/final-ekran-05.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-ekran-06",
+      "title": "Final ekranı · Görsel 6",
+      "file": "exams/archive/final-ekran-06.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-ekran-07",
+      "title": "Final ekranı · Görsel 7",
+      "file": "exams/archive/final-ekran-07.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-ekran-08",
+      "title": "Final ekranı · Görsel 8",
+      "file": "exams/archive/final-ekran-08.png",
+      "exam": "final"
+    },
+    {
+      "id": "final-ekran-09",
+      "title": "Final ekranı · Görsel 9",
+      "file": "exams/archive/final-ekran-09.png",
+      "exam": "final"
+    },
+    {
+      "id": "galeri-01",
+      "title": "Mesaj arşivi · Görsel 1",
+      "file": "exams/archive/galeri-01.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-02",
+      "title": "Mesaj arşivi · Görsel 2",
+      "file": "exams/archive/galeri-02.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-03",
+      "title": "Mesaj arşivi · Görsel 3",
+      "file": "exams/archive/galeri-03.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-04",
+      "title": "Mesaj arşivi · Görsel 4",
+      "file": "exams/archive/galeri-04.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-05",
+      "title": "Mesaj arşivi · Görsel 5",
+      "file": "exams/archive/galeri-05.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-06",
+      "title": "Mesaj arşivi · Görsel 6",
+      "file": "exams/archive/galeri-06.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-07",
+      "title": "Mesaj arşivi · Görsel 7",
+      "file": "exams/archive/galeri-07.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-08",
+      "title": "Mesaj arşivi · Görsel 8",
+      "file": "exams/archive/galeri-08.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-09",
+      "title": "Mesaj arşivi · Görsel 9",
+      "file": "exams/archive/galeri-09.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-10",
+      "title": "Mesaj arşivi · Görsel 10",
+      "file": "exams/archive/galeri-10.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-11",
+      "title": "Mesaj arşivi · Görsel 11",
+      "file": "exams/archive/galeri-11.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-12",
+      "title": "Mesaj arşivi · Görsel 12",
+      "file": "exams/archive/galeri-12.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-13",
+      "title": "Mesaj arşivi · Görsel 13",
+      "file": "exams/archive/galeri-13.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-14",
+      "title": "Mesaj arşivi · Görsel 14",
+      "file": "exams/archive/galeri-14.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-15",
+      "title": "Mesaj arşivi · Görsel 15",
+      "file": "exams/archive/galeri-15.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-16",
+      "title": "Mesaj arşivi · Görsel 16",
+      "file": "exams/archive/galeri-16.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-17",
+      "title": "Mesaj arşivi · Görsel 17",
+      "file": "exams/archive/galeri-17.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-18",
+      "title": "Mesaj arşivi · Görsel 18",
+      "file": "exams/archive/galeri-18.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-19",
+      "title": "Mesaj arşivi · Görsel 19",
+      "file": "exams/archive/galeri-19.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-20",
+      "title": "Mesaj arşivi · Görsel 20",
+      "file": "exams/archive/galeri-20.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-21",
+      "title": "Mesaj arşivi · Görsel 21",
+      "file": "exams/archive/galeri-21.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-22",
+      "title": "Mesaj arşivi · Görsel 22",
+      "file": "exams/archive/galeri-22.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-23",
+      "title": "Mesaj arşivi · Görsel 23",
+      "file": "exams/archive/galeri-23.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-24",
+      "title": "Mesaj arşivi · Görsel 24",
+      "file": "exams/archive/galeri-24.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "galeri-25",
+      "title": "Mesaj arşivi · Görsel 25",
+      "file": "exams/archive/galeri-25.jpeg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-01",
+      "title": "Karma arşiv · Görsel 1",
+      "file": "exams/archive/karma-01.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-02",
+      "title": "Karma arşiv · Görsel 2",
+      "file": "exams/archive/karma-02.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-03",
+      "title": "Karma arşiv · Görsel 3",
+      "file": "exams/archive/karma-03.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-04",
+      "title": "Karma arşiv · Görsel 4",
+      "file": "exams/archive/karma-04.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-05",
+      "title": "Karma arşiv · Görsel 5",
+      "file": "exams/archive/karma-05.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-06",
+      "title": "Karma arşiv · Görsel 6",
+      "file": "exams/archive/karma-06.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-07",
+      "title": "Karma arşiv · Görsel 7",
+      "file": "exams/archive/karma-07.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-08",
+      "title": "Karma arşiv · Görsel 8",
+      "file": "exams/archive/karma-08.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-09",
+      "title": "Karma arşiv · Görsel 9",
+      "file": "exams/archive/karma-09.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-10",
+      "title": "Karma arşiv · Görsel 10",
+      "file": "exams/archive/karma-10.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-11",
+      "title": "Karma arşiv · Görsel 11",
+      "file": "exams/archive/karma-11.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-12",
+      "title": "Karma arşiv · Görsel 12",
+      "file": "exams/archive/karma-12.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-13",
+      "title": "Karma arşiv · Görsel 13",
+      "file": "exams/archive/karma-13.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-14",
+      "title": "Karma arşiv · Görsel 14",
+      "file": "exams/archive/karma-14.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-15",
+      "title": "Karma arşiv · Görsel 15",
+      "file": "exams/archive/karma-15.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-16",
+      "title": "Karma arşiv · Görsel 16",
+      "file": "exams/archive/karma-16.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-17",
+      "title": "Karma arşiv · Görsel 17",
+      "file": "exams/archive/karma-17.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-01",
+      "title": "Vize veya final · Görsel 1",
+      "file": "exams/archive/karma-sinav-01.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-02",
+      "title": "Vize veya final · Görsel 2",
+      "file": "exams/archive/karma-sinav-02.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-03",
+      "title": "Vize veya final · Görsel 3",
+      "file": "exams/archive/karma-sinav-03.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-04",
+      "title": "Vize veya final · Görsel 4",
+      "file": "exams/archive/karma-sinav-04.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-05",
+      "title": "Vize veya final · Görsel 5",
+      "file": "exams/archive/karma-sinav-05.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-06",
+      "title": "Vize veya final · Görsel 6",
+      "file": "exams/archive/karma-sinav-06.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-07",
+      "title": "Vize veya final · Görsel 7",
+      "file": "exams/archive/karma-sinav-07.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-08",
+      "title": "Vize veya final · Görsel 8",
+      "file": "exams/archive/karma-sinav-08.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-09",
+      "title": "Vize veya final · Görsel 9",
+      "file": "exams/archive/karma-sinav-09.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-10",
+      "title": "Vize veya final · Görsel 10",
+      "file": "exams/archive/karma-sinav-10.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-11",
+      "title": "Vize veya final · Görsel 11",
+      "file": "exams/archive/karma-sinav-11.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-12",
+      "title": "Vize veya final · Görsel 12",
+      "file": "exams/archive/karma-sinav-12.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-13",
+      "title": "Vize veya final · Görsel 13",
+      "file": "exams/archive/karma-sinav-13.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-14",
+      "title": "Vize veya final · Görsel 14",
+      "file": "exams/archive/karma-sinav-14.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-15",
+      "title": "Vize veya final · Görsel 15",
+      "file": "exams/archive/karma-sinav-15.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-16",
+      "title": "Vize veya final · Görsel 16",
+      "file": "exams/archive/karma-sinav-16.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-17",
+      "title": "Vize veya final · Görsel 17",
+      "file": "exams/archive/karma-sinav-17.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-18",
+      "title": "Vize veya final · Görsel 18",
+      "file": "exams/archive/karma-sinav-18.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-19",
+      "title": "Vize veya final · Görsel 19",
+      "file": "exams/archive/karma-sinav-19.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-20",
+      "title": "Vize veya final · Görsel 20",
+      "file": "exams/archive/karma-sinav-20.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-21",
+      "title": "Vize veya final · Görsel 21",
+      "file": "exams/archive/karma-sinav-21.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-22",
+      "title": "Vize veya final · Görsel 22",
+      "file": "exams/archive/karma-sinav-22.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-23",
+      "title": "Vize veya final · Görsel 23",
+      "file": "exams/archive/karma-sinav-23.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-24",
+      "title": "Vize veya final · Görsel 24",
+      "file": "exams/archive/karma-sinav-24.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-25",
+      "title": "Vize veya final · Görsel 25",
+      "file": "exams/archive/karma-sinav-25.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-26",
+      "title": "Vize veya final · Görsel 26",
+      "file": "exams/archive/karma-sinav-26.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-27",
+      "title": "Vize veya final · Görsel 27",
+      "file": "exams/archive/karma-sinav-27.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-28",
+      "title": "Vize veya final · Görsel 28",
+      "file": "exams/archive/karma-sinav-28.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-29",
+      "title": "Vize veya final · Görsel 29",
+      "file": "exams/archive/karma-sinav-29.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-30",
+      "title": "Vize veya final · Görsel 30",
+      "file": "exams/archive/karma-sinav-30.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-31",
+      "title": "Vize veya final · Görsel 31",
+      "file": "exams/archive/karma-sinav-31.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-32",
+      "title": "Vize veya final · Görsel 32",
+      "file": "exams/archive/karma-sinav-32.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-33",
+      "title": "Vize veya final · Görsel 33",
+      "file": "exams/archive/karma-sinav-33.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-34",
+      "title": "Vize veya final · Görsel 34",
+      "file": "exams/archive/karma-sinav-34.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-35",
+      "title": "Vize veya final · Görsel 35",
+      "file": "exams/archive/karma-sinav-35.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-36",
+      "title": "Vize veya final · Görsel 36",
+      "file": "exams/archive/karma-sinav-36.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "karma-sinav-37",
+      "title": "Vize veya final · Görsel 37",
+      "file": "exams/archive/karma-sinav-37.jpg",
+      "exam": "other"
+    },
+    {
+      "id": "vize-01",
+      "title": "Vize ekranı · Görsel 1",
+      "file": "exams/archive/vize-01.png",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-02",
+      "title": "Vize ekranı · Görsel 2",
+      "file": "exams/archive/vize-02.png",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-03",
+      "title": "Vize ekranı · Görsel 3",
+      "file": "exams/archive/vize-03.png",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-04",
+      "title": "Vize ekranı · Görsel 4",
+      "file": "exams/archive/vize-04.png",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-05",
+      "title": "Vize ekranı · Görsel 5",
+      "file": "exams/archive/vize-05.png",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-06",
+      "title": "Vize ekranı · Görsel 6",
+      "file": "exams/archive/vize-06.png",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-07",
+      "title": "Vize ekranı · Görsel 7",
+      "file": "exams/archive/vize-07.png",
+      "exam": "vize"
+    },
+    {
+      "id": "vize-08",
+      "title": "Vize ekranı · Görsel 8",
+      "file": "exams/archive/vize-08.png",
+      "exam": "vize"
+    },
+    {
+      "id": "final-ek-1",
+      "title": "Final · Ek görsel 1",
+      "file": "exams/archive/final-ek-1.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-ek-2",
+      "title": "Final · Ek görsel 2",
+      "file": "exams/archive/final-ek-2.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-ek-3",
+      "title": "Final · Ek görsel 3",
+      "file": "exams/archive/final-ek-3.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-ek-4",
+      "title": "Final · Ek görsel 4",
+      "file": "exams/archive/final-ek-4.jpg",
+      "exam": "final"
+    },
+    {
+      "id": "final-ek-5",
+      "title": "Final · Ek görsel 5",
+      "file": "exams/archive/final-ek-5.jpg",
+      "exam": "final"
+    }
+  ],
+  "topics": [
+    {
+      "id": "performans",
+      "title": "Mimari ve Amdahl yasası",
+      "lesson": "performans"
+    },
+    {
+      "id": "ias",
+      "title": "IAS ve komut çevrimi",
+      "lesson": "ias"
+    },
+    {
+      "id": "onbellek",
+      "title": "Önbellekte adres eşleme",
+      "lesson": "onbellek"
+    },
+    {
+      "id": "bellek",
+      "title": "Hamming kodu, RAID ve DMA",
+      "lesson": "bellek"
+    },
+    {
+      "id": "aritmetik",
+      "title": "İkinin tümleyeni ve taşma",
+      "lesson": "aritmetik"
+    },
+    {
+      "id": "mantik",
+      "title": "Mantık kapılarından yazmaca",
+      "lesson": "mantik"
+    },
+    {
+      "id": "adresleme",
+      "title": "Komut kümesi ve adresleme",
+      "lesson": "adresleme"
+    },
+    {
+      "id": "x86",
+      "title": "x86 yazmaçları ve döngüler",
+      "lesson": "x86"
+    }
+  ],
+  "groups": [
+    {
+      "id": "2017-vize",
+      "title": "2017 Bahar · Vize",
+      "exam": "vize",
+      "note": "Sorular kâğıttaki sıraya göre numaralandırıldı."
+    },
+    {
+      "id": "2022-vize",
+      "title": "2022 Bahar · Vize",
+      "exam": "vize",
+      "note": "Sorular kâğıttaki sıraya göre numaralandırıldı."
+    },
+    {
+      "id": "alistirma",
+      "title": "Alıştırma · CSE 206 slaytları",
+      "exam": "practice"
+    }
+  ],
+  "questions": [
+    {
+      "id": "2017-vize-q1",
+      "type": "open",
+      "group": "2017-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 5,
+      "label": "2017 Vize · 1",
+      "number": "1",
+      "topics": [
+        "performans"
+      ],
+      "paper": "exams/archive/2017-vize.pdf#page=1",
+      "ref": "2017 Bahar · Vize · s. 1 · Soru 1",
+      "stem": "Explain the difference between Computer organization and Computer Architecture."
+    },
+    {
+      "id": "2017-vize-q2",
+      "type": "open",
+      "group": "2017-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 5,
+      "label": "2017 Vize · 2",
+      "number": "2",
+      "topics": [
+        "performans"
+      ],
+      "paper": "exams/archive/2017-vize.pdf#page=1",
+      "ref": "2017 Bahar · Vize · s. 1 · Soru 2",
+      "stem": "Define the terms word and wafer?"
+    },
+    {
+      "id": "2017-vize-q3",
+      "type": "open",
+      "group": "2017-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 10,
+      "label": "2017 Vize · 3",
+      "number": "3",
+      "topics": [
+        "ias"
+      ],
+      "paper": "exams/archive/2017-vize.pdf#page=1",
+      "ref": "2017 Bahar · Vize · s. 1 · Soru 3",
+      "stem": "Write the full name of the abbreviated terms considering the context of computer organization. MBR, MAR, IBR, PC, AC, ARM, QPI, MMU, RAID, SIMD."
+    },
+    {
+      "id": "2017-vize-q4",
+      "type": "open",
+      "group": "2017-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 10,
+      "label": "2017 Vize · 4",
+      "number": "4",
+      "topics": [
+        "performans"
+      ],
+      "paper": "exams/archive/2017-vize.pdf#page=1",
+      "ref": "2017 Bahar · Vize · s. 1 · Soru 4",
+      "stem": "If 20% of an application is performed serially, what is the maximum speedup? Write the formula and solution."
+    },
+    {
+      "id": "2017-vize-q5",
+      "type": "open",
+      "group": "2017-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 10,
+      "label": "2017 Vize · 5",
+      "number": "5",
+      "topics": [
+        "bellek"
+      ],
+      "paper": "exams/archive/2017-vize.pdf#page=1",
+      "ref": "2017 Bahar · Vize · s. 1 · Soru 5",
+      "stem": "Test if the code word 011101100011 is correct, assuming that it was created using an even parity Hamming Code. a) If it is incorrect, indicate what the correct code word should have been. b) Indicate what the original data was."
+    },
+    {
+      "id": "2017-vize-q6",
+      "type": "open",
+      "group": "2017-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 20,
+      "label": "2017 Vize · 6",
+      "number": "6",
+      "topics": [
+        "ias"
+      ],
+      "paper": "exams/archive/2017-vize.pdf#page=2",
+      "ref": "2017 Bahar · Vize · s. 2 · Soru 6",
+      "stem": "Given the memory contents of the IAS computer shown below: Address Contents 08A 010FA210FB 08B 010FA0F08D 08C 020FA210FB 08D (blank). a) Show the symbolic representation of the program, starting at address 08A. You can find IAS instruction format and IAS Instruction set in Figure 1 and Table 2. b) Explain what this program does?",
+      "hints": [
+        "Komut tablosu sınav PDF’sinin 4. sayfasında."
+      ]
+    },
+    {
+      "id": "2017-vize-q7",
+      "type": "open",
+      "group": "2017-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 15,
+      "label": "2017 Vize · 7",
+      "number": "7",
+      "topics": [
+        "onbellek"
+      ],
+      "paper": "exams/archive/2017-vize.pdf#page=2",
+      "ref": "2017 Bahar · Vize · s. 2 · Soru 7",
+      "stem": "Consider a machine with a byte addressable main memory of 2¹⁶ bytes and block size of 8 bytes. Assume that a direct mapped cache consisting of 32 lines is used with this machine. a) How is a 16-bit memory address divided into tag, line number, and byte number? b) Into what line would bytes with each of the following addresses be stored? 0001 0001 0001 1011, 1100 0011 0011 0100, 1101 0000 0001 1101, 1010 1010 1010 1010 c) Suppose the byte with address 0001 1010 0001 1010 is stored in the cache. What are the addresses of the other bytes stored along with it? d) How many total bytes of memory can be stored in the cache?"
+    },
+    {
+      "id": "2017-vize-q8",
+      "type": "open",
+      "group": "2017-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 10,
+      "label": "2017 Vize · 8",
+      "number": "8",
+      "topics": [
+        "onbellek"
+      ],
+      "paper": "exams/archive/2017-vize.pdf#page=3",
+      "ref": "2017 Bahar · Vize · s. 3 · Soru 8",
+      "stem": "Consider a memory system that uses a 32-bit address to address at the byte level, plus a cache that uses a 64-byte line size. Assume a direct mapped cache with a tag field in the address of 20 bits. Show the address format and determine the following parameters: number of addressable units, number of blocks in main memory, number of lines in cache, size of tag."
+    },
+    {
+      "id": "2017-vize-q9",
+      "type": "open",
+      "group": "2017-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 15,
+      "label": "2017 Vize · 9",
+      "number": "9",
+      "topics": [
+        "adresleme"
+      ],
+      "paper": "exams/archive/2017-vize.pdf#page=3",
+      "ref": "2017 Bahar · Vize · s. 3 · Soru 9",
+      "stem": "Write a program for one-address machine for performing the following operations in sequence. You allowed to use only the list of instructions from Table 1. X = (A + B) * (C - D); Y = X / (A * D); Table 1 One-address instructions 1 Address Instructions LOAD M STORE M ADD M SUB M MUL M DIV M"
+    },
+    {
+      "id": "2022-vize-q1",
+      "type": "open",
+      "group": "2022-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 5,
+      "label": "2022 Vize · 1",
+      "number": "1",
+      "topics": [
+        "performans"
+      ],
+      "paper": "exams/archive/2022-vize.pdf#page=1",
+      "ref": "2022 Bahar · Vize · s. 1 · Soru 1",
+      "stem": "Explain the difference between Computer organization and Computer Architecture."
+    },
+    {
+      "id": "2022-vize-q2",
+      "type": "open",
+      "group": "2022-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 17,
+      "label": "2022 Vize · 2",
+      "number": "2",
+      "topics": [
+        "ias"
+      ],
+      "paper": "exams/archive/2022-vize.pdf#page=1",
+      "ref": "2022 Bahar · Vize · s. 1 · Soru 2",
+      "stem": "Write the full name of the abbreviated terms considering the context of computer organization. MBR, MAR, IBR, PC, AC, ARM, QPI, MMU, RAID, RAS, ALU, GPU, USB, ISA, RISC, CISC, DMA."
+    },
+    {
+      "id": "2022-vize-q3",
+      "type": "open",
+      "group": "2022-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 5,
+      "label": "2022 Vize · 3",
+      "number": "3",
+      "topics": [
+        "performans"
+      ],
+      "paper": "exams/archive/2022-vize.pdf#page=1",
+      "ref": "2022 Bahar · Vize · s. 1 · Soru 3",
+      "stem": "If 80% of an application is performed serially, what is the maximum speedup? Write the formula and solution."
+    },
+    {
+      "id": "2022-vize-q4",
+      "type": "open",
+      "group": "2022-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 10,
+      "label": "2022 Vize · 4",
+      "number": "4",
+      "topics": [
+        "onbellek"
+      ],
+      "paper": "exams/archive/2022-vize.pdf#page=1",
+      "ref": "2022 Bahar · Vize · s. 1 · Soru 4",
+      "stem": "A 4-way set-associative cache memory unit with a capacity of 16 KB is built using a block size of 8 words (be careful!). The word length is 32 bits. The size of the physical address space is 4 GB. What is the number of bits for the TAG field?"
+    },
+    {
+      "id": "2022-vize-q5",
+      "type": "open",
+      "group": "2022-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 4,
+      "label": "2022 Vize · 5",
+      "number": "5",
+      "topics": [
+        "bellek"
+      ],
+      "paper": "exams/archive/2022-vize.pdf#page=1",
+      "ref": "2022 Bahar · Vize · s. 1 · Soru 5",
+      "stem": "How many check bits are needed if the Hamming error correction code is used to detect single bit errors in a 1024-bit data word?"
+    },
+    {
+      "id": "2022-vize-q6",
+      "type": "open",
+      "group": "2022-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 4,
+      "label": "2022 Vize · 6",
+      "number": "6",
+      "topics": [
+        "bellek"
+      ],
+      "paper": "exams/archive/2022-vize.pdf#page=2",
+      "ref": "2022 Bahar · Vize · s. 2 · Soru 6",
+      "stem": "Which RAID level provides the highest capacity for the same number of disks?"
+    },
+    {
+      "id": "2022-vize-q7",
+      "type": "open",
+      "group": "2022-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 10,
+      "label": "2022 Vize · 7",
+      "number": "7",
+      "topics": [
+        "bellek"
+      ],
+      "paper": "exams/archive/2022-vize.pdf#page=2",
+      "ref": "2022 Bahar · Vize · s. 2 · Soru 7",
+      "stem": "The following code word 010101100010 has a problem. Perform your computations in the following empty area assuming that the code word was created using an even parity Hamming Code. a) Which bit is incorrect (indicate the position) b) Write the correct code word. c) Indicate what the original (correct) data was (8 bit data)"
+    },
+    {
+      "id": "2022-vize-q8",
+      "type": "open",
+      "group": "2022-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 10,
+      "label": "2022 Vize · 8",
+      "number": "8",
+      "topics": [
+        "onbellek"
+      ],
+      "paper": "exams/archive/2022-vize.pdf#page=2",
+      "ref": "2022 Bahar · Vize · s. 2 · Soru 8",
+      "stem": "Consider a memory system that uses a 32-bit address to address at the byte level, plus a cache that uses a 64-byte line size. Assume a direct mapped cache with a tag field in the address of 20 bits. Show the address format and determine the following parameters: number of addressable units : number of blocks in main memory : number of lines in cache : total cache memory capacity : size of tag :"
+    },
+    {
+      "id": "2022-vize-q9",
+      "type": "open",
+      "group": "2022-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 5,
+      "label": "2022 Vize · 9",
+      "number": "9",
+      "topics": [
+        "performans"
+      ],
+      "paper": "exams/archive/2022-vize.pdf#page=2",
+      "ref": "2022 Bahar · Vize · s. 2 · Soru 9",
+      "stem": "What is speculative execution?"
+    },
+    {
+      "id": "2022-vize-q10",
+      "type": "open",
+      "group": "2022-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 10,
+      "label": "2022 Vize · 10",
+      "number": "10",
+      "topics": [
+        "ias"
+      ],
+      "paper": "exams/archive/2022-vize.pdf#page=2",
+      "ref": "2022 Bahar · Vize · s. 2 · Soru 10",
+      "stem": "Given the memory contents of the IAS computer shown below: Address Contents 08A 010FA210FB 08B 010FA0F08D 08C 020FA210FB 08D (blank). Explain (semantically) what this program does? You can find IAS instruction format and IAS Instruction set in Figure 1 and Table 2.",
+      "hints": [
+        "Komut tablosu sınav PDF’sinin 4. sayfasında."
+      ]
+    },
+    {
+      "id": "2022-vize-q11",
+      "type": "open",
+      "group": "2022-vize",
+      "exam": "vize",
+      "lang": "en",
+      "points": 20,
+      "label": "2022 Vize · 11",
+      "number": "11",
+      "topics": [
+        "adresleme"
+      ],
+      "paper": "exams/archive/2022-vize.pdf#page=3",
+      "ref": "2022 Bahar · Vize · s. 3 · Soru 11",
+      "stem": "Write an IAS program to compute the factorial f(n)=n! using instructions from the Table 2 where the value of n is stored at the memory location 0FA. After the execution of your program the output value f(n) must be stored at location 0FB. For example, if the content of 0FA is 4 then a value of 24 (4!) must be present in memory location 0FB. Initial memory: 0FA = 4, 0FB = 0, 0FC = 0, 0FD = 0. Hint: I added a new instruction (MOV) in Table 2 to assign a scalar value to AC. At first, think about the pseudocode.",
+      "hints": [
+        "Komut tablosu sınav PDF’sinin 4. sayfasında."
+      ]
+    },
+    {
+      "id": "alistirma-1",
+      "type": "mcq",
+      "topics": [
+        "performans"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "Bir programın %60’ı üç kat hızlanırsa toplam hızlanma yaklaşık kaç kattır?",
+      "options": [
+        "1,2",
+        "1,67",
+        "2,4",
+        "3"
+      ],
+      "answer": 1,
+      "why": "Yeni süre ilk sürenin 0,4 + 0,6 / 3 = 0,6 katıdır. Hızlanma 1 / 0,6 olur."
+    },
+    {
+      "id": "alistirma-2",
+      "type": "mcq",
+      "topics": [
+        "performans"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "Hangisi bilgisayar organizasyonuna örnektir?",
+      "options": [
+        "ADD komutunun anlamı",
+        "Görünür yazmaç adları",
+        "Önbelleğin kaç yollu olduğu",
+        "Komut kodlaması"
+      ],
+      "answer": 2,
+      "why": "Önbellek eşlemesi aynı komut kümesini farklı donanımlarla gerçekleştirme tercihidir."
+    },
+    {
+      "id": "alistirma-3",
+      "type": "mcq",
+      "topics": [
+        "ias"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "IAS komutunun 20 bitinden 12’si adres için ayrılırsa kaç farklı işlem kodu kodlanabilir?",
+      "options": [
+        "256",
+        "8",
+        "128",
+        "4096"
+      ],
+      "answer": 0,
+      "why": "Kalan 8 bit 256 desen verir. Bunların hepsinin tanımlı olması gerekmez."
+    },
+    {
+      "id": "alistirma-4",
+      "type": "mcq",
+      "topics": [
+        "ias"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "Bellek okumasında istenen adres ile dönen sözcüğü sırasıyla hangi IAS yazmaçları tutar?",
+      "options": [
+        "MBR ve MAR",
+        "PC ve IR",
+        "IBR ve AC",
+        "MAR ve MBR"
+      ],
+      "answer": 3,
+      "why": "MAR adresi taşır, okunan sözcük MBR’a gelir."
+    },
+    {
+      "id": "alistirma-5",
+      "type": "mcq",
+      "topics": [
+        "onbellek"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "32 bit bayt adresli, 64 bayt bloklu ve 256 kümeli önbellekte etiket kaç bittir?",
+      "options": [
+        "16",
+        "18",
+        "20",
+        "24"
+      ],
+      "answer": 1,
+      "why": "Ofsete 6, küme seçimine 8 bit gider. 32 − 6 − 8 = 18."
+    },
+    {
+      "id": "alistirma-6",
+      "type": "mcq",
+      "topics": [
+        "onbellek"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "Başlangıçta boş, dört satırlı doğrudan eşlemeli önbellekte 0, 4, 0, 0 blok dizisi kaç isabet verir?",
+      "options": [
+        "0",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 2,
+      "why": "0 ve 4 aynı satırı paylaşır. İlk üç erişimde blok değişir, sonuncuda 0 hâlâ satırdadır."
+    },
+    {
+      "id": "alistirma-7",
+      "type": "mcq",
+      "topics": [
+        "bellek"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "Hamming kodunda 11 veri biti için tek hata düzeltmeye en az kaç denetim biti yeter?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "why": "Dört bitle 16 durum kodlanır. 11 + 4 konum ve hatasız durum tam sığar."
+    },
+    {
+      "id": "alistirma-8",
+      "type": "mcq",
+      "topics": [
+        "bellek"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "Hangi yöntem bir veri bloğunu aygıttan ana belleğe CPU’nun her sözcüğü taşımasına gerek kalmadan aktarır?",
+      "options": [
+        "DMA",
+        "LRU",
+        "RAID 0",
+        "XOR"
+      ],
+      "answer": 0,
+      "why": "DMA denetleyicisi işlemcinin ayarladığı aktarımı yürütür."
+    },
+    {
+      "id": "alistirma-9",
+      "type": "mcq",
+      "topics": [
+        "aritmetik"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "Sekiz bitlik ikinin tümleyeninde 11110110 değeri kaçtır?",
+      "options": [
+        "246",
+        "−9",
+        "−118",
+        "−10"
+      ],
+      "answer": 3,
+      "why": "Bitleri tersleyip 1 ekleyince 00001010 elde edilir. Büyüklük 10’dur."
+    },
+    {
+      "id": "alistirma-10",
+      "type": "mcq",
+      "topics": [
+        "aritmetik"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "Sekiz bitlik işaretli tam sayı toplamlarından hangisi taşar?",
+      "options": [
+        "−64 + (−64)",
+        "100 + 28",
+        "−1 + 1",
+        "63 + 64"
+      ],
+      "answer": 1,
+      "why": "Aralık −128 ile 127 arasındadır. 128 üst sınırı aşar."
+    },
+    {
+      "id": "alistirma-11",
+      "type": "mcq",
+      "topics": [
+        "mantik"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "Sekiz girişten birini seçen çoklayıcı için en az kaç seçim biti gerekir?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "8"
+      ],
+      "answer": 2,
+      "why": "Üç bit ile sekiz farklı giriş kodlanır."
+    },
+    {
+      "id": "alistirma-12",
+      "type": "mcq",
+      "topics": [
+        "mantik"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "Yarım toplayıcıda A=1, B=0 ise toplam ve elde sırasıyla nedir?",
+      "options": [
+        "1 ve 0",
+        "0 ve 1",
+        "1 ve 1",
+        "0 ve 0"
+      ],
+      "answer": 0,
+      "why": "XOR bir, AND sıfır üretir."
+    },
+    {
+      "id": "alistirma-13",
+      "type": "mcq",
+      "topics": [
+        "adresleme"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "PC’ye göreli bir komutta taban olarak 208 kullanılıyor. Bayt uzaklığı −12 ise hedef nedir?",
+      "options": [
+        "220",
+        "208",
+        "12",
+        "196"
+      ],
+      "answer": 3,
+      "why": "İşaretli uzaklık tabana eklenir. 208 − 12 = 196."
+    },
+    {
+      "id": "alistirma-14",
+      "type": "mcq",
+      "topics": [
+        "adresleme"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "Ödevdeki 4 bit işlem kodlu 16 bit komutta işaretsiz işlenenin en büyük değeri nedir?",
+      "options": [
+        "65535",
+        "4095",
+        "4096",
+        "255"
+      ],
+      "answer": 1,
+      "why": "12 bitlik alan sıfırdan başlayarak 4096 değer taşır."
+    },
+    {
+      "id": "alistirma-15",
+      "type": "mcq",
+      "topics": [
+        "x86"
+      ],
+      "group": "alistirma",
+      "exam": "practice",
+      "lang": "tr",
+      "ref": "Alıştırma · CSE 206 slaytları",
+      "stem": "BL=F0h iken MOVSX AX, BL sonrasında AX hangi değeri alır?",
+      "options": [
+        "00F0h",
+        "F000h",
+        "FFF0h",
+        "FF0Fh"
+      ],
+      "answer": 2,
+      "why": "F0h baytının en yüksek biti 1 olduğundan üst bayt FFh olur."
+    }
+  ]
+}

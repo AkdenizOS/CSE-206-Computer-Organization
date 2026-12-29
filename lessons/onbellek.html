@@ -1,0 +1,59 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span>
+  <h1>Önbellekte adres eşleme</h1>
+  <p class="lead">CPU emülatörü ödevindeki 16 baytlık önbelleğe 0, 1, 16 ve tekrar 0 adresleriyle eriş. Hangi okumada veri hazır?</p>
+  <p><a href="../resources/slides/2024-2025/week04-06-ch4-cache-memory.pdf">2024-2025 · Hafta 04</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="onbellek-1" data-min="3">
+    <h2>Önce bloğu bul</h2>
+    <div class="box box--intuition"><p>Ödevde bir blok 2 bayt, önbellek 8 satır. 0 ve 1 aynı blokta. İlk okuma ikisini birden getirir. Böylece komşu bayta erişim isabet (hit) olur. Bu, mekânsal yerelliktir (spatial locality).</p></div>
+  </section>
+  <section class="lsec" id="onbellek-2" data-min="3">
+    <h2>Satırı ve etiketi ayır</h2>
+    <div class="box box--example"><p>Doğrudan eşlemede (direct mapping) blok numarası $b=\lfloor a/2\rfloor$, satır $b\bmod 8$, etiket $\lfloor b/8\rfloor$. 16 adresi blok 8’e gider. Satırı 0, etiketi 1’dir. Aşağıda her okumadan önce hangi etiketin kalacağını tahmin et.</p></div>
+    <div id="onbellek-iz"></div>
+    <div class="quiz" id="onbellek-kontrol-1">
+      <p class="quiz__q">2 baytlık blok ve 8 satırlı doğrudan eşlemede 19 adresi hangi satıra gider?</p>
+      <button class="quiz__opt" data-correct>1<span class="why">Blok 9, satır 9 mod 8 = 1. Kalan bayt ofseti 1’dir.</span></button>
+      <button class="quiz__opt">3<span class="why">Blok 9, satır 9 mod 8 = 1. Kalan bayt ofseti 1’dir.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="onbellek-3" data-min="3">
+    <h2>Küme sayısını hesapla</h2>
+    <div class="box box--rule"><p>Dört yollu (4-way) bir önbellekte her küme dört satır taşır. 16 KiB kapasite ve 8 adet 32 bitlik sözcükten oluşan blok için önce $8\times4=32$ bayt bul. 512 satır, 128 küme eder. 32 bit adreste 5 bit ofset ve 7 bit küme ayrılınca 20 bit etiket kalır.</p></div>
+    <div data-exam-ref="2022-vize-q4"></div>
+  </section>
+  <section class="lsec" id="onbellek-4" data-min="3">
+    <h2>Çakışmayı tanı</h2>
+    <div class="box box--trap"><p>0 ve 16 aynı satırı istediği için doğrudan eşlemede birbirini çıkarır. İki yollu bir kümede ikisi birlikte kalabilir. Dolu kümede en uzun süredir erişilmeyen satırı seçmek LRU kuralıdır.</p></div>
+    <div class="quiz" id="onbellek-kontrol-2">
+      <p class="quiz__q">64 baytlık blokta tek bir baytı seçmek için kaç ofset biti gerekir?</p>
+      <button class="quiz__opt">8<span class="why">2 üzeri 6, bloktaki 64 konumu ayırır.</span></button>
+      <button class="quiz__opt" data-correct>6<span class="why">2 üzeri 6, bloktaki 64 konumu ayırır.</span></button>
+    </div>
+  </section>
+</article>
+<script>
+(() => {
+  const lines = Array(8).fill("–");
+  const frames = [0, 1, 16, 0].map(address => {
+    const block = Math.floor(address / 2);
+    const line = block % lines.length;
+    const tag = Math.floor(block / lines.length);
+    const hit = lines[line] === tag;
+    lines[line] = tag;
+    return {
+      state: `Adres ${address} → Blok ${block} → Satır ${line} · Etiket ${tag}`,
+      caption: `${hit ? "İsabet" : "Kaçırma"} · Satır 0–7 etiketleri: ${lines.join(" | ")}`
+    };
+  });
+  Lab.stepper(document.getElementById("onbellek-iz"), {
+    frames,
+    render(frame, index, stage) {
+      stage.style.color = "var(--accent)";
+      stage.textContent = frame.state;
+    }
+  });
+})();
+</script>

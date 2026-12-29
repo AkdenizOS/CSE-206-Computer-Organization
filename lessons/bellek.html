@@ -1,0 +1,35 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span>
+  <h1>Hamming kodu, RAID ve DMA</h1>
+  <p class="lead">Bir bit bozulduğunda yerini nasıl bulursun? Bir disk kaybolduğunda aynı fikir nasıl işe yarar?</p>
+  <p><a href="../resources/slides/2024-2025/week04-06-ch4-cache-memory.pdf">2024-2025 · Hafta 04</a> · <a href="../resources/slides/2024-2025/week08-ch5-ch6-external-memory-and-io.pdf">2024-2025 · Hafta 08</a> · <a href="../resources/slides/2024-2025/week11-ch12-instruction-sets.pdf">2024-2025 · Hafta 11</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="bellek-1" data-min="3">
+    <h2>Hata konumuna yer aç</h2>
+    <div class="box box--intuition"><p>Dört veri bitine üç denetim biti ekle. Yedi olası tek bit hatası ve hatasız durum için sekiz işaret gerekir. Hamming kodunda $m$ veri biti için en küçük $r$ değerini $2^r\ge m+r+1$ ile bulursun.</p></div>
+  </section>
+  <section class="lsec" id="bellek-2" data-min="3">
+    <h2>Sendromu oku</h2>
+    <div class="box box--example"><p>Konumları sağdan 1 ile başlat. Çift eşlikte (even parity) 1 numaralı denetim 1, 3, 5, 7’yi kapsar. 2 numara 2, 3, 6, 7’yi, 4 numara 4, 5, 6, 7’yi kapsar. Yalnız 1 ve 4 başarısızsa sendrom $101_2=5$ olur. Tek hata varsayımıyla 5. biti tersle.</p></div>
+    <div class="quiz" id="bellek-kontrol-1">
+      <p class="quiz__q">Hamming kodunda tek hata var. 2 ve 4 denetimleri başarısız, 1 başarılı. Hangi bit bozuk?</p>
+      <button class="quiz__opt" data-correct>6<span class="why">Başarısız denetimlerin ağırlıklarını topla. 4 + 2 = 6.</span></button>
+      <button class="quiz__opt">2<span class="why">Başarısız denetimlerin ağırlıklarını topla. 4 + 2 = 6.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="bellek-3" data-min="3">
+    <h2>Disk kaybını karşıla</h2>
+    <div class="box box--rule"><p>RAID 5 veriyi ve eşliği disklere dağıtır. Bir şeritte $P=A\oplus B$ ise kaybolan A bloğu $P\oplus B$ ile geri gelir. Dört eşit 2 TB diskte kullanılabilir kapasite 6 TB olur. RAID 0 tüm 8 TB’ı kullanır ama yedeklilik sağlamaz.</p></div>
+    <div data-exam-ref="2022-vize-q7"></div>
+  </section>
+  <section class="lsec" id="bellek-4" data-min="3">
+    <h2>Aktarımı kim yapar?</h2>
+    <div class="box box--trap"><p>Doğrudan bellek erişiminde (DMA) işlemci aktarımın adresini ve boyunu ayarlar. Denetleyici veriyi aygıt ile ana bellek arasında taşır ve tamamlanmayı kesmeyle bildirebilir. İşlemci her sözcüğü ayrı ayrı kopyalamaz.</p></div>
+    <div class="quiz" id="bellek-kontrol-2">
+      <p class="quiz__q">Beş eşit 1 TB diskli RAID 5 dizisinde kullanılabilir kapasite nedir?</p>
+      <button class="quiz__opt">5 TB<span class="why">Dağıtılmış eşlik toplam bir disk kadar alan tutar.</span></button>
+      <button class="quiz__opt" data-correct>4 TB<span class="why">Dağıtılmış eşlik toplam bir disk kadar alan tutar.</span></button>
+    </div>
+  </section>
+</article>

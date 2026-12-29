@@ -1,0 +1,35 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span>
+  <h1>Komut kümesi ve adresleme</h1>
+  <p class="lead">Bir komutta 12 yazıyorsa işlemci 12’yi mi kullanır, yoksa 12 numaralı hücreyi mi okur?</p>
+  <p><a href="../resources/slides/2024-2025/week11-ch12-instruction-sets.pdf">2024-2025 · Hafta 11</a> · <a href="../resources/slides/2023-2024/week13-ch13-addressing-modes.pdf">2023-2024 · Hafta 13</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="adresleme-1" data-min="3">
+    <h2>Alanları çöz</h2>
+    <div class="box box--intuition"><p>CPU emülatörü ödevinde 16 bitlik komutun ilk 4 biti işlem kodu, kalan 12 biti işlenen (operand). 0001 000000001100 komutunda 0001, LOAD anlamına gelir ve AC’ye doğrudan 12 sabitini yükler.</p></div>
+  </section>
+  <section class="lsec" id="adresleme-2" data-min="3">
+    <h2>Bir adresi takip et</h2>
+    <div class="box box--example"><p>$M[12]=40$ ve $M[40]=7$ olsun. Sabit işlenen (immediate) 12 verir. Doğrudan adresleme (direct) ile 40, bellek dolaylı adresleme (indirect) ile 7 okunur. Her adımda adresin etrafına bir bellek okuması daha ekle.</p></div>
+    <div class="quiz" id="adresleme-kontrol-1">
+      <p class="quiz__q">M[5]=9 ve M[9]=14 ise 5 alanı bellek dolaylı kipte hangi değeri verir?</p>
+      <button class="quiz__opt">9<span class="why">İlk okuma adresi, ikinci okuma veriyi getirir.</span></button>
+      <button class="quiz__opt" data-correct>14<span class="why">İlk okuma adresi, ikinci okuma veriyi getirir.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="adresleme-3" data-min="3">
+    <h2>Göreli hedefi bul</h2>
+    <div class="box box--rule"><p>PC’ye göreli adreslemede (PC-relative) etkin adres $EA=PC+\text{displacement}$. Sonraki komut adresi 104 ve işaretli uzaklık −8 ise hedef 96’dır. Ödevdeki mutlak JMP komutunda ise hedef alanı doğrudan kullanılır.</p></div>
+    <div data-exam-ref="2017-vize-q9"></div>
+  </section>
+  <section class="lsec" id="adresleme-4" data-min="3">
+    <h2>Akümülatörü koru</h2>
+    <div class="box box--trap"><p>Tek adresli makinede ADD B, AC üzerine yazar. $(A+B)(C-D)$ için önce LOAD A, ADD B, STORE T ile toplamı sakla. Sonra LOAD C, SUB D, MUL T ile çarpımı kur. Ara sonucu saklamadan LOAD C yürütürsen toplam kaybolur.</p></div>
+    <div class="quiz" id="adresleme-kontrol-2">
+      <p class="quiz__q">Tek adresli makinede AC=9 ve M[3]=4. SUB 3 işlemi AC’den bellek değerini çıkarıyorsa sonuç nedir?</p>
+      <button class="quiz__opt" data-correct>5<span class="why">Adres 3’teki değer 4 olduğu için 9 − 4 hesaplanır.</span></button>
+      <button class="quiz__opt">6<span class="why">Adres 3’teki değer 4 olduğu için 9 − 4 hesaplanır.</span></button>
+    </div>
+  </section>
+</article>

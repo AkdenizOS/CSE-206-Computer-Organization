@@ -1,0 +1,35 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span>
+  <h1>IAS ve komut çevrimi</h1>
+  <p class="lead">Bellekten tek okumayla iki komut gelirse işlemci ikincisini nerede bekletir?</p>
+  <p><a href="../resources/slides/2024-2025/week02-ch2-computer-evolution.pdf">2024-2025 · Hafta 02</a> · <a href="../resources/slides/2024-2025/week03-ch3-computer-systems.pdf">2024-2025 · Hafta 03</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="ias-1" data-min="3">
+    <h2>Bir sözcüğü ikiye böl</h2>
+    <div class="box box--intuition"><p>IAS’ta bir bellek sözcüğü (word) 40 bittir. Komut içeriyorsa solda ve sağda 20’şer bit vardır. Her yarıda 8 bit işlem kodu (opcode) ve 12 bit adres bulunur.</p></div>
+  </section>
+  <section class="lsec" id="ias-2" data-min="3">
+    <h2>Getirme adımını izle</h2>
+    <div class="box box--example"><p>Program sayacı (PC) 08A’yı gösterirken adres MAR’a, okunan sözcük MBR’a gider. 010FA210FB sözcüğünü 010FA ve 210FB diye ayır. Sol komutun 01 kodu IR’a, 0FA adresi MAR’a geçer. Sağ komut IBR’da bekler.</p></div>
+    <div class="quiz" id="ias-kontrol-1">
+      <p class="quiz__q">IAS’ta sol komut yürütülürken bekleyen sağ komut hangi yazmaçtadır?</p>
+      <button class="quiz__opt" data-correct>IBR<span class="why">IBR bir komut yarısını, MAR ise bellek adresini tutar.</span></button>
+      <button class="quiz__opt">MAR<span class="why">IBR bir komut yarısını, MAR ise bellek adresini tutar.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="ias-3" data-min="3">
+    <h2>Veriyi takip et</h2>
+    <div class="box box--rule"><p>01, LOAD işlemidir. $M[0FA]=7$ ise akümülatör (AC) 7 olur. Sağdaki 21, STOR işlemidir. Aynı değer 0FB’ye yazılır. Bu iki komutun etkisini $M[0FB] \gets M[0FA]$ diye özetleyebilirsin.</p></div>
+    <div data-exam-ref="2017-vize-q6"></div>
+  </section>
+  <section class="lsec" id="ias-4" data-min="3">
+    <h2>Sıradaki komutu seç</h2>
+    <div class="box box--trap"><p>Sıralı yürütmede IBR doluyken sağ yarı kullanılır. Sol komut alınan bir dallanma ise eski sağ yarıyı çalıştırmak hatalıdır. Atlama hedefinin hangi yarıyı seçtiğini komut kodundan oku.</p></div>
+    <div class="quiz" id="ias-kontrol-2">
+      <p class="quiz__q">IAS’ta 12 bitlik adres alanıyla kaç farklı sözcük seçilebilir?</p>
+      <button class="quiz__opt">2048<span class="why">Her bit iki değer alır. 2 üzeri 12 farklı adres vardır.</span></button>
+      <button class="quiz__opt" data-correct>4096<span class="why">Her bit iki değer alır. 2 üzeri 12 farklı adres vardır.</span></button>
+    </div>
+  </section>
+</article>

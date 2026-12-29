@@ -1,0 +1,35 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span>
+  <h1>Mimari ve Amdahl yasası</h1>
+  <p class="lead">Bir program 100 saniye sürüyor. İşin %80’ini dört kat hızlandırırsan kaç saniye kazanırsın?</p>
+  <p><a href="../resources/slides/2024-2025/week01-ch1-corg-introduction.pdf">2024-2025 · Hafta 01</a> · <a href="../resources/slides/2024-2025/week02-ch2-computer-evolution.pdf">2024-2025 · Hafta 02</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="performans-1" data-min="3">
+    <h2>Programcı ne görür?</h2>
+    <div class="box box--intuition"><p>Aynı makine kodunu çalıştıran iki işlemci farklı sürelerde sonuç verebilir. Mimari (architecture) komutun anlamını, organizasyon (organization) o komutu gerçekleştiren devreleri anlatır. Önbellek kapasitesi ikinci gruptadır.</p></div>
+  </section>
+  <section class="lsec" id="performans-2" data-min="3">
+    <h2>Süreyi ikiye ayır</h2>
+    <div class="box box--example"><p>Seri bölüm 20 saniye kalır. Paralel bölüm 80 saniyeden 20’ye iner. Yeni süre 40 saniye, kazanç 60 saniye, hızlanma (speedup) ise $100/40=2{,}5$ kattır.</p></div>
+    <div class="quiz" id="performans-kontrol-1">
+      <p class="quiz__q">100 saniyelik işin 20 saniyesi sabit, kalanı iki kat hızlanıyor. Yeni süre nedir?</p>
+      <button class="quiz__opt">50 s<span class="why">Yalnızca 80 saniyeyi ikiye böl, ardından sabit 20 saniyeyi ekle.</span></button>
+      <button class="quiz__opt" data-correct>60 s<span class="why">Yalnızca 80 saniyeyi ikiye böl, ardından sabit 20 saniyeyi ekle.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="performans-3" data-min="3">
+    <h2>Üst sınırı bul</h2>
+    <div class="box box--rule"><p>İlk sürenin $p$ kadarı $k$ kat hızlanıyorsa $S=1/((1-p)+p/k)$. Paralel bölümün süresini sıfıra yaklaştır. $p=0{,}8$ için geriye %20 kalır, dolayısıyla sınır 5 kattır.</p></div>
+    <div data-exam-ref="2017-vize-q4"></div>
+  </section>
+  <section class="lsec" id="performans-4" data-min="3">
+    <h2>Tahminin bedeli</h2>
+    <div class="box box--trap"><p>İşlemci dallanmanın sonucunu beklerken tahmin ettiği yoldaki komutları çalıştırabilir (speculative execution). Tahmin yanlışsa o yoldaki sonuçları mimari duruma yazamaz. Boşa giden çevrimler ideal hızlanmayı düşürür.</p></div>
+    <div class="quiz" id="performans-kontrol-2">
+      <p class="quiz__q">Sürenin %25’i seri kalıyorsa ideal hızlanmanın üst sınırı kaçtır?</p>
+      <button class="quiz__opt" data-correct>4<span class="why">Seri payın tersi 1 / 0,25 = 4 eder.</span></button>
+      <button class="quiz__opt">3<span class="why">Seri payın tersi 1 / 0,25 = 4 eder.</span></button>
+    </div>
+  </section>
+</article>

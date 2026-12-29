@@ -1,0 +1,34 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span>
+  <h1>Mantık kapılarından yazmaca</h1>
+  <p class="lead">İki giriş de 1 iken toplam biti neden 0 çıkar?</p>
+  <p><a href="../resources/slides/2024-2025/week10-ch11-digital-logic.pdf">2024-2025 · Hafta 10</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="mantik-1" data-min="3">
+    <h2>Tek basamakta topla</h2>
+    <div class="box box--intuition"><p>İkilik sistemde $1+1=10_2$. Düşük basamaktaki toplam (sum) girişlerin XOR’u, sonraki basamağa giden elde (carry) AND’idir. Bu iki çıkışlı devre yarım toplayıcıdır (half adder).</p></div>
+  </section>
+  <section class="lsec" id="mantik-2" data-min="3">
+    <h2>Gelen eldeyi ekle</h2>
+    <div class="box box--example"><p>Tam toplayıcıda (full adder) önce $T=A\oplus B$ bul. Toplam $T\oplus C_{in}$ olur. A ve B birlikte 1 ise ya da T ile gelen elde birlikte 1 ise çıkış eldesi oluşur.</p></div>
+    <div class="quiz" id="mantik-kontrol-1">
+      <p class="quiz__q">Tam toplayıcının üç girişi de 1. Toplam biti ve çıkış eldesi sırasıyla nedir?</p>
+      <button class="quiz__opt" data-correct>1 ve 1<span class="why">Üç tane 1’in toplamı ikilik 11’dir.</span></button>
+      <button class="quiz__opt">0 ve 1<span class="why">Üç tane 1’in toplamı ikilik 11’dir.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="mantik-3" data-min="3">
+    <h2>Sonucu seç</h2>
+    <div class="box box--rule"><p>İki girişli çoklayıcı (multiplexer) toplama ve mantık sonuçlarından birini seçebilir. Seçim biti 0 iken A, 1 iken B aktarılıyorsa $Y=\overline{S}A+SB$. Buradaki artı mantıksal VEYA’dır.</p></div>
+  </section>
+  <section class="lsec" id="mantik-4" data-min="3">
+    <h2>Sonucu sakla</h2>
+    <div class="box box--trap"><p>Birleşimsel devrenin (combinational circuit) çıkışı girişlerle değişir. Yükselen kenar tetiklemeli D flip-flop, D’yi saat yükselirken örnekler. Dört tanesini aynı saate bağlayarak dört bitlik bir yazmaç kurabilirsin.</p></div>
+    <div class="quiz" id="mantik-kontrol-2">
+      <p class="quiz__q">Yükselen kenarda D=1 örneklendi. Sonraki yükselen kenardan önce D=0 oldu. Asenkron giriş yoksa Q kaçtır?</p>
+      <button class="quiz__opt">0<span class="why">Q, sonraki etkin kenara kadar örneklenen değeri korur.</span></button>
+      <button class="quiz__opt" data-correct>1<span class="why">Q, sonraki etkin kenara kadar örneklenen değeri korur.</span></button>
+    </div>
+  </section>
+</article>

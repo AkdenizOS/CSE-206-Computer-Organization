@@ -1,0 +1,34 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span>
+  <h1>İkinin tümleyeni ve taşma</h1>
+  <p class="lead">Aynı 1111 bitleri nasıl hem 15 hem de −1 anlamına gelebilir?</p>
+  <p><a href="../resources/slides/2024-2025/week09-ch9-ch10-number-systems-and-computer-arithmetic.pdf">2024-2025 · Hafta 09</a></p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="aritmetik-1" data-min="3">
+    <h2>En soldaki bitin ağırlığı</h2>
+    <div class="box box--intuition"><p>İşaretsiz (unsigned) okumada 1111 değeri $8+4+2+1=15$. Dört bitlik ikinin tümleyeninde (two’s complement) en soldaki ağırlık −8 olur. Sonuç $-8+4+2+1=-1$.</p></div>
+  </section>
+  <section class="lsec" id="aritmetik-2" data-min="3">
+    <h2>Negatifi oluştur</h2>
+    <div class="box box--example"><p>Dört bitte 5 sayısı 0101’dir. Bitleri tersleyince 1010, bir ekleyince 1011 elde edilir. Kontrol için −8 + 2 + 1 hesabını yap. 0101 ile toplandığında düşük dört bit sıfır kalır.</p></div>
+    <div class="quiz" id="aritmetik-kontrol-1">
+      <p class="quiz__q">Dört bitlik ikinin tümleyeninde 1101 kaçtır?</p>
+      <button class="quiz__opt">−5<span class="why">Ağırlıklar −8 + 4 + 1 verir.</span></button>
+      <button class="quiz__opt" data-correct>−3<span class="why">Ağırlıklar −8 + 4 + 1 verir.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="aritmetik-3" data-min="3">
+    <h2>Aralığı denetle</h2>
+    <div class="box box--rule"><p>$n$ bit için işaretli aralık $[-2^{n-1},2^{n-1}-1]$. Dört bitte 1000 değeri −8’dir. Tersleyip bir eklemek aynı deseni üretir çünkü +8 bu aralığın dışındadır.</p></div>
+  </section>
+  <section class="lsec" id="aritmetik-4" data-min="3">
+    <h2>İki farklı uyarı</h2>
+    <div class="box box--trap"><p>0111 + 0001 = 1000 işleminde dışarı elde (carry) çıkmaz. İki pozitif sayıdan negatif sonuç geldiği için işaretli taşma (overflow) vardır. 1111 + 0001 işleminde ise elde çıkar, işaretli sonuç doğru biçimde 0’dır.</p></div>
+    <div class="quiz" id="aritmetik-kontrol-2">
+      <p class="quiz__q">Dört bitlik işaretli toplamada 0100 + 0100 taşar mı?</p>
+      <button class="quiz__opt" data-correct>Evet<span class="why">4 + 4 = 8, temsil edilebilen en büyük değer 7’dir.</span></button>
+      <button class="quiz__opt">Hayır<span class="why">4 + 4 = 8, temsil edilebilen en büyük değer 7’dir.</span></button>
+    </div>
+  </section>
+</article>
